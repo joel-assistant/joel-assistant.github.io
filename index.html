@@ -233,7 +233,7 @@ header::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:3px
 <section class="band hue" id="hue">
   <div class="flood" id="flood"></div><div class="glow"></div><div class="tname" id="tname" aria-hidden="true">Violet</div><canvas class="wave" id="wave" aria-hidden="true"></canvas>
   <h2>Pick his colour</h2>
-  <p class="lead">These are six of JOEL’s own themes. Choose one and this page changes with him.</p>
+  <p class="lead">These are six of JOEL’s own themes. Choose one and this page changes with him. Stealth is purple until he starts thinking, then he turns pink, as shown here.</p>
   <div class="sw" id="sw"></div>
   <div class="pic" id="pic"><img src="img/joel-violet.webp" width="1700" height="1063" alt="JOEL's window in the chosen colour"></div>
 </section>
@@ -383,11 +383,11 @@ const wave=dt=>{const b=wv.getBoundingClientRect();if(b.bottom<0||b.top>innerHei
  for(let x=g/2,i=0;x<WW;x+=g,i++){const v=Math.abs(Math.sin(i*.31+wt*2.1)*.5+Math.sin(i*.13-wt*1.4)*.35+Math.sin(i*.71+wt*3.3)*.25),h=Math.min(WH-4,10+v*WH*(.42+volume*.5));wx.beginPath();wx.roundRect(x-g*.28,(WH-h)/2,g*.56,h,g*.28);wx.fill()}};
 sizeWave();addEventListener('resize',()=>{sizeWave();if(still)wave(0)});if(still)addEventListener('scroll',()=>wave(0),{passive:true});
 // Themes, with the colours JOEL uses
-const hues={violet:'#9b8aff',arc:'#38c6ff',iron:'#ff5a45',frost:'#cfe9ff',matrix:'#2bff88',stealth:'#a48bff'};
+const hues={violet:'#9b8aff',arc:'#38c6ff',iron:'#ff5a45',frost:'#cfe9ff',matrix:'#2bff88',stealth:'#ff86d9'};
 $('#sw').innerHTML=Object.entries(hues).map(([k,c])=>`<button id="hue-${k}" data-k="${k}" aria-pressed="${k==='violet'}"><i style="background:${c}"></i>${k[0].toUpperCase()+k.slice(1)}</button>`).join('');
 let cur='violet',job=0;
 const paint=async(k,from)=>{
- if(k===cur)return;cur=k;const id=++job,c=hues[k],src=`img/joel-${k}.webp`,pic=$('#pic'),hue=$('#hue'),flood=$('#flood');
+ if(k===cur)return;cur=k;const id=++job,c=hues[k],src=`img/joel-${k==='stealth'?'stealth-pink':k}.webp`,pic=$('#pic'),hue=$('#hue'),flood=$('#flood');
  all('#sw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));try{localStorage.setItem('hue',k)}catch{}
  const nm=$('#tname'),label=k[0].toUpperCase()+k.slice(1);if(still||!from)nm.textContent=label;else{nm.animate([{opacity:.13},{opacity:0}],{duration:260,fill:'forwards'}).onfinish=e=>{nm.textContent=cur[0].toUpperCase()+cur.slice(1);nm.animate([{opacity:0,transform:'translateX(120px)'},{opacity:.13,transform:'none'}],{duration:700,easing:'cubic-bezier(.2,.8,.2,1)'});e.target.cancel()};volume=1}
  const top=new Image;top.alt='';top.src=src;try{await top.decode()}catch{}
