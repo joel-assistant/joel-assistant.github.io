@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>JOEL V1</title>
+<meta name="claude:search" content="The page for JOEL V1, the first version of a free voice assistant. A live green reactor answers example questions, with a picture of the old window, what it could do, and a download.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The first JOEL. Say “Hey Joel”, click the reactor or type, and he opens your apps, reads your email and sets your timers.">
+<meta property="og:title" content="JOEL V1">
+<meta property="og:image" content="https://joel-assistant.github.io/img/v1.webp">
+<link rel="canonical" href="https://joel-assistant.github.io/v1.html">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-v="1">
+<canvas id="sky" aria-hidden="true"></canvas><canvas id="disc" aria-hidden="true"></canvas>
+
+<header>
+  <a class="logo" href="index.html" aria-label="JOEL, home"><img src="img/icon.png" width="36" height="36" alt=""><span>JOEL</span></a>
+  <nav class="seg" aria-label="Versions"><a href="v1.html" aria-current=page><span>JOEL </span>V1</a><a href="v2.html"><span>JOEL </span>V2</a><a href="index.html"><span>JOEL </span>V3</a></nav>
+  <a class="btn small" href="#download">Download</a>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="words">
+    <h1>JOEL V1</h1>
+    <p>The first JOEL. Say “Hey Joel”, click the reactor or type, and he opens your apps, reads your email and sets your timers.</p>
+    <div class="row"><a class="btn" href="#download">Download JOEL V1</a><a class="btn alt" href="index.html">Go to JOEL V3</a></div>
+    <p class="fine">3 August 2026. Free and open source.</p>
+  </div>
+  <div class="live">
+    <div id="space"></div>
+    <div id="said" aria-live="polite"><q id="you"></q><p id="joel"></p></div>
+  </div>
+  <div class="try">
+    <div class="chips" id="chips"><span>Ask him</span></div>
+    <div class="dots" id="dots"><span>Colour him</span></div>
+  </div>
+</section>
+
+<section id="window">
+  <h2>Everything in one window</h2>
+  <p class="lead">The reactor sits in the middle. Your computer, the weather and your timers are on the left, and the conversation is on the right.</p>
+  <figure><img class="big" id="window-shot" src="img/v1.webp" width="1680" height="1050" alt="JOEL V1: computer stats, weather and timers on the left, a green reactor in the middle and the conversation on the right"><figcaption>The V1 window, with sample data.</figcaption></figure>
+</section>
+
+<section id="can">
+  <h2>What he could do</h2>
+  <div class="say"><div><h3>Hears his name</h3><p>Say “Hey Joel”, and talk over him when you want to interrupt.</p></div><div><h3>Runs your computer</h3><p>Apps, files, windows, browser tabs, volume, brightness and Wi-Fi.</p></div><div><h3>Email and calendar</h3><p>Reads Gmail and your Outlook calendar, and asks before he sends anything.</p></div><div><h3>Keeps time</h3><p>Reminders, timers, a stopwatch, focus sessions and routines.</p></div><div><h3>Sees your screen</h3><p>Ask what’s on it, or have him explain an error.</p></div><div><h3>Reads your documents</h3><p>Ask about your Word, PowerPoint, PDF and text files.</p></div><div><h3>Knows your voice</h3><p>He learns who’s speaking and can ignore strangers.</p></div><div><h3>Your choice of AI</h3><p>More than ten AI services, or one on your own computer.</p></div><div><h3>Interprets</h3><p>He can translate a conversation while you talk.</p></div></div>
+</section>
+
+<section id="next">
+  <h2>Then came V2</h2>
+  <p class="lead">V2 turned purple, worked fully on the Mac, and learned to edit files, Word and Excel. <a href="v2.html">See JOEL V2</a></p>
+</section>
+
+<section id="download">
+  <h2>Download JOEL V1</h2>
+  <div class="win"><div><h3>Windows</h3><p>You need Python 3.10 or newer, a microphone and an AI key.</p><a class="btn dark" href="https://github.com/joel2312-code/JOEL/archive/refs/tags/v1.0.0.zip">Download the ZIP</a></div>
+  <ol><li>Unzip it and double-click <b>install_windows.bat</b>.</li><li>Paste an AI key when it asks. You can get a free one from <a href="https://console.groq.com/keys">Groq</a>.</li><li>Start him with <b>run_joel.bat</b>.</li></ol></div>
+  <div class="three"><div><h3>Mac and Linux</h3><p>Unzip it, run <code>bash install_mac_linux.sh</code>, then <code>bash run_joel.sh</code>. Control of apps and windows is partial.</p><a class="btn alt" href="https://github.com/joel2312-code/JOEL/archive/refs/tags/v1.0.0.zip">Download the ZIP</a></div>
+  <div><h3>The newest JOEL</h3><p>Old versions don't get fixes any more, so most people should take V3.</p><a class="btn alt" href="index.html#download">Get JOEL V3</a></div>
+  <div><h3>On GitHub</h3><p>See the code and the notes for this version.</p><a class="btn alt" href="https://github.com/joel2312-code/JOEL/releases/tag/v1.0.0">Open the release</a></div></div>
+</section>
+</main>
+
+<footer>
+  <p>JOEL is an independent open source project. He isn't made or endorsed by any of the companies named here. The pictures show sample data.</p>
+  <nav><a href="https://github.com/joel2312-code/JOEL">GitHub</a><a href="https://github.com/joel2312-code/JOEL/blob/main/docs/USER_GUIDE.md">User guide</a><a href="https://github.com/joel2312-code/JOEL/issues">Report a problem</a><a href="https://github.com/joel2312-code/JOEL/blob/main/LICENSE">MIT licence</a></nav>
+</footer>
+<script src="galaxy.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
